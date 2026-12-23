@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AvianDataHub.Tests/AvianDataHub.Tests.csproj" />
+  <Project Path="AvianDataHub/AvianDataHub.csproj" />
+</Solution>
